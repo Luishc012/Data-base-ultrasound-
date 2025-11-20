@@ -1,0 +1,2 @@
+{"image_path": "images/sample1.png", "uterine_horn_left_bbox": [120, 150, 80, 60], "uterine_horn_right_bbox": [300, 140, 85, 70], "endometrium_thickness_mm": 4.2, "luminal_diameter_mm": 9.1}
+{"image_path": "images/sample2.png", "uterine_horn_left_bbox": [110, 160, 78, 64], "uterine_horn_right_bbox": [290, 130, 82, 72], "endometrium_thickness_mm": 3.9, "luminal_diameter_mm": 8.6}
